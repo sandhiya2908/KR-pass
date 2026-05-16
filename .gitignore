@@ -1,0 +1,31 @@
+﻿# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Expo
+.expo/
+web-build/
+.expo-shared/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# React Native / Metro
+.expo/
+*.keystore
+
+# IDEs
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.log
+
+# Archive
+__MACOSX/

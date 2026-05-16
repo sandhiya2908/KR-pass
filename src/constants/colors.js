@@ -1,0 +1,17 @@
+export const COLORS = {
+  primary: '#2563EB',
+  primaryDark: '#1D4ED8',
+  secondary: '#10B981',
+  danger: '#EF4444',
+  warning: '#F59E0B',
+  pending: '#F59E0B',
+  approved: '#10B981',
+  rejected: '#EF4444',
+  background: '#F8FAFC',
+  cardBackground: '#FFFFFF',
+  textPrimary: '#1F2937',
+  textSecondary: '#6B7280',
+  border: '#E5E7EB',
+  shadow: 'rgba(0, 0, 0, 0.1)',
+  gradient: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+};

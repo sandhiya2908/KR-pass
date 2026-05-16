@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Arun Kumar",
+    "staff_id": "STFAM1",
+    "department": "AIML",
+    "year": 1,
+    "password": "STFAM1"
+  },
+  {
+    "name": "Bala Kumar",
+    "staff_id": "STFAM2",
+    "department": "AIML",
+    "year": 2,
+    "password": "STFAM2"
+  },
+  {
+    "name": "Charan Kumar",
+    "staff_id": "STFAM3",
+    "department": "AIML",
+    "year": 3,
+    "password": "STFAM3"
+  },
+  {
+    "name": "Dinesh Kumar",
+    "staff_id": "STFAM4",
+    "department": "AIML",
+    "year": 4,
+    "password": "STFAM4"
+  },
+  {
+    "name": "Ezhil Kumar",
+    "staff_id": "STFAD1",
+    "department": "AIDS",
+    "year": 1,
+    "password": "STFAD1"
+  },
+  {
+    "name": "Farhan Kumar",
+    "staff_id": "STFAD2",
+    "department": "AIDS",
+    "year": 2,
+    "password": "STFAD2"
+  },
+  {
+    "name": "Gokul Kumar",
+    "staff_id": "STFAD3",
+    "department": "AIDS",
+    "year": 3,
+    "password": "STFAD3"
+  },
+  {
+    "name": "Hari Kumar",
+    "staff_id": "STFAD4",
+    "department": "AIDS",
+    "year": 4,
+    "password": "STFAD4"
+  },
+  {
+    "name": "Irfan Kumar",
+    "staff_id": "STFCB1",
+    "department": "CSBS",
+    "year": 1,
+    "password": "STFCB1"
+  },
+  {
+    "name": "Jeeva Kumar",
+    "staff_id": "STFCB2",
+    "department": "CSBS",
+    "year": 2,
+    "password": "STFCB2"
+  },
+  {
+    "name": "Karthik Kumar",
+    "staff_id": "STFCB3",
+    "department": "CSBS",
+    "year": 3,
+    "password": "STFCB3"
+  },
+  {
+    "name": "Lokesh Kumar",
+    "staff_id": "STFCB4",
+    "department": "CSBS",
+    "year": 4,
+    "password": "STFCB4"
+  },
+  {
+    "name": "Manoj Kumar",
+    "staff_id": "STFCS1",
+    "department": "CSE",
+    "year": 1,
+    "password": "STFCS1"
+  },
+  {
+    "name": "Naveen Kumar",
+    "staff_id": "STFCS2",
+    "department": "CSE",
+    "year": 2,
+    "password": "STFCS2"
+  },
+  {
+    "name": "Prakash Kumar",
+    "staff_id": "STFCS3",
+    "department": "CSE",
+    "year": 3,
+    "password": "STFCS3"
+  },
+  {
+    "name": "Rahul Kumar",
+    "staff_id": "STFCS4",
+    "department": "CSE",
+    "year": 4,
+    "password": "STFCS4"
+  },
+  {
+    "name": "Sanjay Kumar",
+    "staff_id": "STFEE1",
+    "department": "EEE",
+    "year": 1,
+    "password": "STFEE1"
+  },
+  {
+    "name": "Tarun Kumar",
+    "staff_id": "STFEE2",
+    "department": "EEE",
+    "year": 2,
+    "password": "STFEE2"
+  },
+  {
+    "name": "Vijay Kumar",
+    "staff_id": "STFEE3",
+    "department": "EEE",
+    "year": 3,
+    "password": "STFEE3"
+  },
+  {
+    "name": "Yogesh Kumar",
+    "staff_id": "STFEE4",
+    "department": "EEE",
+    "year": 4,
+    "password": "STFEE4"
+  },
+  {
+    "name": "Arun Raj",
+    "staff_id": "STFEC1",
+    "department": "ECE",
+    "year": 1,
+    "password": "STFEC1"
+  },
+  {
+    "name": "Bala Raj",
+    "staff_id": "STFEC2",
+    "department": "ECE",
+    "year": 2,
+    "password": "STFEC2"
+  },
+  {
+    "name": "Charan Raj",
+    "staff_id": "STFEC3",
+    "department": "ECE",
+    "year": 3,
+    "password": "STFEC3"
+  },
+  {
+    "name": "Dinesh Raj",
+    "staff_id": "STFEC4",
+    "department": "ECE",
+    "year": 4,
+    "password": "STFEC4"
+  }
+]
